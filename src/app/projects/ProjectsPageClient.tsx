@@ -1,145 +1,152 @@
 "use client";
 
-import { motion } from "motion/react";
-import { ExternalLink, Github, ArrowLeft } from "lucide-react";
-import Link from "next/link";
-import { ImageWithFallback } from "@/components/ImageWithFallback";
-import content from "@/data/content.json";
+import { useEffect, useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { Search, X } from "lucide-react";
+import type { Category, Project } from "@/lib/content";
+import { ProjectCard } from "@/components/projects/ProjectCard";
 
-export default function ProjectsPageClient() {
-  const { projects } = content;
+const lc = (s: string) => s.toLowerCase();
+
+export default function ProjectsPageClient({
+  projects,
+  categories,
+  techs,
+}: {
+  projects: Project[];
+  categories: Category[];
+  techs: string[];
+}) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const params = useSearchParams();
+
+  const q = params.get("q") ?? "";
+  const cat = params.get("cat") ?? "";
+  const selectedTech = useMemo(() => (params.get("tech") ?? "").split(",").filter(Boolean), [params]);
+  const [showAllTech, setShowAllTech] = useState(false);
+  const [term, setTerm] = useState(q);
+  // only sync from the URL when filters are cleared, to avoid fighting fast typing
+  useEffect(() => {
+    if (!q) setTerm("");
+  }, [q]);
+
+  const update = (next: { q?: string; cat?: string; tech?: string[] }) => {
+    const sp = new URLSearchParams(params.toString());
+    const set = (k: string, v: string) => (v ? sp.set(k, v) : sp.delete(k));
+    if (next.q !== undefined) set("q", next.q);
+    if (next.cat !== undefined) set("cat", next.cat);
+    if (next.tech !== undefined) set("tech", next.tech.join(","));
+    const qs = sp.toString();
+    router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
+  };
+
+  const filtered = useMemo(() => {
+    const query = lc(q.trim());
+    return projects.filter((p) => {
+      if (cat && !p.category.some((c) => lc(c) === lc(cat))) return false;
+      const stack = [...p.tags, ...p.libraries].map(lc);
+      if (selectedTech.length && !selectedTech.every((t) => stack.includes(lc(t)))) return false;
+      if (query) {
+        const hay = lc([p.title, p.subtitle, p.description, ...p.features, ...p.tags, ...p.libraries].join(" "));
+        return query.split(/\s+/).every((word) => hay.includes(word));
+      }
+      return true;
+    });
+  }, [projects, q, cat, selectedTech]);
+
+  const toggleTech = (t: string) =>
+    update({
+      tech: selectedTech.some((x) => lc(x) === lc(t))
+        ? selectedTech.filter((x) => lc(x) !== lc(t))
+        : [...selectedTech, t],
+    });
+
+  const visibleTechs = showAllTech ? techs : techs.slice(0, 18);
+  const active = !!(q || cat || selectedTech.length);
 
   return (
-    <div className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <Link
-        href="/"
-        className="inline-flex items-center gap-2 text-(--color-text-secondary) hover:text-(--color-text-heading) transition-colors mb-8"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        Back to Home
-      </Link>
+    <div className="mt-10">
+      <div className="card space-y-4 p-4 sm:p-5">
+        <label className="relative block">
+          <span className="sr-only">Search projects</span>
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-faint" />
+          <input
+            type="search"
+            value={term}
+            onChange={(e) => {
+              setTerm(e.target.value);
+              update({ q: e.target.value });
+            }}
+            placeholder="Search by name, feature or tech (e.g. rag, stripe, mcp)"
+            className="input pl-9"
+          />
+        </label>
 
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        className="text-center mb-16"
-      >
-        <h1 className="text-4xl md:text-5xl font-bold gradient-text mb-6">
-          All Projects
-        </h1>
-        <p className="text-(--color-text-secondary) max-w-2xl mx-auto">
-          {projects.description}
-        </p>
-      </motion.div>
+        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by category">
+          <span className="label mr-1 w-16">type</span>
+          <button type="button" className="chip" data-active={!cat} onClick={() => update({ cat: "" })}>
+            All
+          </button>
+          {categories.map((c) => (
+            <button
+              key={c}
+              type="button"
+              className="chip"
+              data-active={lc(cat) === lc(c)}
+              aria-pressed={lc(cat) === lc(c)}
+              onClick={() => update({ cat: lc(cat) === lc(c) ? "" : c })}
+            >
+              {c}
+            </button>
+          ))}
+        </div>
 
-      <div className="max-w-5xl mx-auto space-y-20">
-        {projects.items.map((project, index) => (
-          <motion.div
-            key={project.title}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: index * 0.1 }}
-            className="group"
-          >
-            <div className="glass-strong rounded-3xl overflow-hidden border border-(--color-border) hover:border-(--color-border-hover) transition-all flex flex-col md:flex-row">
-              {/* Image Section */}
-              <div className="relative w-full md:w-2/5 h-64 md:h-auto overflow-hidden">
-                <div
-                  className={`absolute inset-0 bg-linear-to-br ${project.gradient} opacity-20 group-hover:opacity-30 transition-opacity`}
-                />
-                <ImageWithFallback
-                  src={project.image}
-                  alt={project.title}
-                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-
-                {/* Overlay Links */}
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4 backdrop-blur-sm">
-                  {project.id && (
-                    <Link
-                      href={`/projects/${project.id}`}
-                      className="px-4 py-2 rounded-full glass-strong border border-white/20 text-white text-sm hover:scale-105 active:scale-95 transition-transform bg-white/10 hover:bg-white/20"
-                      title="View Details"
-                    >
-                      View Details
-                    </Link>
-                  )}
-                  {project.websiteLink && (
-                    <a
-                      href={project.websiteLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-12 h-12 rounded-full glass-strong border border-white/20 flex items-center justify-center hover:scale-110 active:scale-95 transition-transform bg-white/10 hover:bg-white/20"
-                      title="View Live Demo"
-                    >
-                      <ExternalLink className="w-6 h-6 text-white" />
-                    </a>
-                  )}
-                  {project.githubLink && (
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-12 h-12 rounded-full glass-strong border border-white/20 flex items-center justify-center hover:scale-110 active:scale-95 transition-transform bg-white/10 hover:bg-white/20"
-                      title="View Source Code"
-                    >
-                      <Github className="w-6 h-6 text-white" />
-                    </a>
-                  )}
-                </div>
-              </div>
-
-              {/* Content Section */}
-              <div className="p-8 md:p-10 flex-1 flex flex-col justify-center relative min-h-[300px]">
-                <div
-                  className={`absolute top-0 right-0 w-64 h-64 bg-linear-to-br ${project.gradient} opacity-5 blur-3xl rounded-full translate-x-1/2 -translate-y-1/2`}
-                />
-
-                <div className="relative z-10">
-                  {project.id ? (
-                    <Link
-                      href={`/projects/${project.id}`}
-                      className="inline-block"
-                    >
-                      <h3 className="text-2xl md:text-3xl font-bold text-(--color-text-heading) mb-4 group-hover:text-blue-400 transition-colors cursor-pointer">
-                        {project.title}
-                      </h3>
-                    </Link>
-                  ) : (
-                    <h3 className="text-2xl md:text-3xl font-bold text-(--color-text-heading) mb-4 group-hover:text-blue-400 transition-colors">
-                      {project.title}
-                    </h3>
-                  )}
-
-                  <p className="text-(--color-text-body) text-lg leading-relaxed mb-6">
-                    {project.description}
-                  </p>
-
-                  <div className="flex flex-wrap gap-2 mb-8">
-                    {project.tags.map((tag: string) => (
-                      <Link
-                        key={tag}
-                        href={`/tech/${encodeURIComponent(tag)}`}
-                        className="text-xs font-medium px-3 py-1.5 rounded-full bg-(--color-tag-bg) text-(--color-tag-text) border border-(--color-border) hover:bg-(--color-card-hover-bg) transition-colors"
-                      >
-                        {tag}
-                      </Link>
-                    ))}
-                  </div>
-
-                  <div className="flex items-center gap-6">
-                    <div
-                      className={`h-1.5 w-full rounded-full bg-linear-to-r ${project.gradient}`}
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        ))}
+        <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by technology">
+          <span className="label mr-1 w-16">tech</span>
+          {visibleTechs.map((t) => {
+            const on = selectedTech.some((x) => lc(x) === lc(t));
+            return (
+              <button key={t} type="button" className="chip" data-active={on} aria-pressed={on} onClick={() => toggleTech(t)}>
+                {t}
+              </button>
+            );
+          })}
+          {techs.length > 18 ? (
+            <button type="button" className="font-mono text-xs text-muted hover:text-accent" onClick={() => setShowAllTech((s) => !s)}>
+              {showAllTech ? "− fewer" : `+ ${techs.length - 18} more`}
+            </button>
+          ) : null}
+        </div>
       </div>
+
+      <div className="mt-6 flex items-center justify-between">
+        <p className="font-mono text-xs text-muted" aria-live="polite">
+          {filtered.length} of {projects.length} projects
+        </p>
+        {active ? (
+          <button
+            type="button"
+            onClick={() => router.replace(pathname, { scroll: false })}
+            className="inline-flex items-center gap-1 font-mono text-xs text-muted hover:text-accent"
+          >
+            <X className="h-3.5 w-3.5" /> clear filters
+          </button>
+        ) : null}
+      </div>
+
+      {filtered.length ? (
+        <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {filtered.map((p) => (
+            <ProjectCard key={p.id} project={p} />
+          ))}
+        </div>
+      ) : (
+        <div className="card mt-4 p-10 text-center">
+          <p className="text-strong">Nothing matches those filters.</p>
+          <p className="mt-1 text-sm text-muted">Try fewer filters, or a broader search term.</p>
+        </div>
+      )}
     </div>
   );
 }

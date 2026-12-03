@@ -1,177 +1,503 @@
 {
+  "site": {
+    "name": "Nitin Kanzariya",
+    "role": "Full Stack Developer & AI Platform Engineer",
+    "url": "https://nitinkanzariya.vercel.app",
+    "email": "nkanzariya40@gmail.com",
+    "phone": "+91 7778877805",
+    "location": "Ahmedabad, Gujarat, India",
+    "timezone": "Asia/Kolkata",
+    "github": "https://github.com/nitinkanzariya",
+    "linkedin": "https://linkedin.com/in/nitinkanzariya",
+    "resume": "/NitinKanzariya_Resume.pdf",
+    "availability": "Open to full-time roles & selective freelance"
+  },
   "hero": {
-    "status": "Turning Ideas into Reality",
-    "title": {
-      "line1": "Full Stack Developer &",
-      "line2": "AI Platform Engineer"
+    "eyebrow": "Full Stack Developer · AI Platform Engineer",
+    "headline": {
+      "pre": "I build",
+      "em": "production SaaS & AI systems",
+      "post": "from database to deploy."
     },
-    "description": "I architect production-grade SaaS platforms and intelligent AI agents from the ground up — from real-time WebSocket infrastructure to RAPTOR-style RAG pipelines. Specializing in React, Next.js, Node.js, Python FastAPI, and multi-LLM orchestration with LangGraph.",
-    "buttons": {
-      "primary": {
-        "text": "View Projects",
-        "link": "projects"
+    "intro": "Full-stack engineer with 2+ years shipping multi-tenant SaaS end to end: Next.js & React frontends, Node.js / Payload / FastAPI backends, and applied-AI features with real guardrails like agent tool access, RAG pipelines, voice and workflow automation.",
+    "terminal": [
+      {
+        "cmd": "whoami",
+        "out": "nitin: full-stack + applied AI · ahmedabad, india"
       },
-      "secondary": {
-        "text": "Contact Me",
-        "link": "#contact"
+      {
+        "cmd": "now",
+        "out": "shipping an AI workspace & MCP platform for an enterprise CRM"
+      },
+      {
+        "cmd": "stack --daily",
+        "out": "next.js · react · typescript · node · payload cms · mongodb · python · langgraph"
       }
-    },
-    "techIcons": [
-      { "label": "Web Development | Backend & APIs", "icon": "Code" },
-      { "label": "AI Solutions", "icon": "Brain" }
+    ],
+    "facts": [
+      { "label": "based in", "value": "Ahmedabad, IN (IST)" },
+      { "label": "experience", "value": "2+ years" },
+      { "label": "focus", "value": "SaaS platforms · AI agents" },
+      { "label": "status", "value": "Open to new opportunities" }
     ],
     "image": {
       "src": "/profile_photo.JPG",
-      "alt": "Nitin Kanzariya - Full Stack Developer & AI Platform Engineer"
-    },
-    "floatingCards": [
-      { "text": "9+ Projects", "color": "green" },
-      { "text": "AI Expert", "color": "blue" }
-    ]
+      "alt": "Portrait of Nitin Kanzariya",
+      "caption": "fig. 1: nitin, ahmedabad"
+    }
   },
   "about": {
-    "sectionTitle": "About Me",
-    "headline": "Crafting Digital Excellence",
-    "stats": [
-      { "label": "Years Experience", "value": "2.5+", "icon": "Briefcase" },
-      { "label": "Projects Completed", "value": "9+", "icon": "Award" },
-      { "label": "Client Satisfaction", "value": "100%", "icon": "TrendingUp" }
+    "paragraphs": [
+      "I'm a full-stack developer and AI platform engineer who likes owning a feature from the schema to the last pixel. Over the past 2+ years I've shipped multi-tenant SaaS products, real-time systems and production AI features across React/Next.js, Node.js, Payload CMS, Python FastAPI and .NET.",
+      "Today I work on an enterprise CRM suite where I build the AI workspace (parallel streaming chats, voice, record-aware agents) and the MCP layer that lets AI agents use CRM data safely through per-user API keys, grant-based RBAC and tenant guards. On the side I'm building Aegis, a multi-tenant AI customer-support platform with LangGraph RAG pipelines and multi-LLM routing."
     ],
-    "bio": {
-      "name": "Nitin Kanzariya",
-      "location": "Ahmedabad, Gujarat, India",
-      "paragraphs": [
-        "I'm a Full Stack Developer and AI Platform Engineer with 2.5+ years of experience designing, building, and shipping production-grade SaaS applications end to end. My work spans the full spectrum — from interactive React/Next.js frontends and real-time WebSocket systems to high-throughput Node.js APIs, Python FastAPI microservices, and .NET backends. I don't just write features; I architect systems that scale.",
-        "What sets me apart is the intersection of full-stack engineering and applied AI. I've built RAPTOR-style tree-based RAG pipelines with LangGraph, designed multi-LLM orchestration supporting OpenAI, Anthropic, Google Gemini, Groq, and Ollama, and implemented agentic tool-calling systems where AI agents autonomously query live PostgreSQL, MySQL, and MongoDB databases — with human-in-the-loop approval gates for safety. I don't use AI as a buzzword; I engineer production AI systems with proper guardrails."
-      ]
-    },
     "strengths": [
-      "Architecting multi-tenant SaaS platforms with complete billing, RBAC, and SSO",
-      "Building RAG-powered AI agents using LangGraph, LangChain, and tree-based indexing (RAPTOR)",
-      "Multi-LLM orchestration across OpenAI, Anthropic, Google Gemini, Groq, and Ollama",
-      "Full-stack development with React 19, Next.js 16, Node.js, Express 5, Python FastAPI, and .NET",
-      "Real-time systems using Socket.io, SignalR, WebSockets, and Firebase",
-      "Database tool access with AI-driven query execution across PostgreSQL, MySQL, and MongoDB"
+      "Owning features end to end: UI, API, data model, access control and rollout",
+      "Applied AI with guardrails: MCP tool access, RAG, agent workflows, human approval",
+      "Multi-tenant SaaS: tenant isolation, RBAC, billing, SSO",
+      "Real-time & streaming UX: SSE/WebSocket chat, live updates, voice",
+      "Performance work: server-side aggregation, pagination, caching, queued jobs"
+    ]
+  },
+  "stats": [
+    { "value": "2+", "label": "years shipping production software" },
+    { "value": "10+", "label": "projects, from SaaS to mobile" },
+    { "value": "~195", "label": "commits across 5 services since Jul 2026" }
+  ],
+  "now": {
+    "sectionTitle": "now",
+    "headline": "What I'm working on",
+    "updated": "Nov 2026",
+    "role": {
+      "title": "Full Stack Developer, AI Platform",
+      "company": "Enterprise SaaS company (NDA)",
+      "period": "Jul 2026 – Present",
+      "location": "Ahmedabad, India",
+      "summary": "I build AI and productivity features for a multi-tenant CRM & operations suite: several Next.js apps on one shared Payload CMS backend, plus a mail-sync service. Most of my work spans all three layers: React UI, backend endpoints and MCP tools, and the access control around them."
+    },
+    "metrics": [
+      { "value": "95", "label": "commits · backend & MCP" },
+      { "value": "73", "label": "commits · CRM app" },
+      { "value": "5", "label": "services contributed to" }
+    ],
+    "stack": [
+      "Next.js",
+      "React.js",
+      "TypeScript",
+      "Payload CMS",
+      "MongoDB",
+      "MCP",
+      "vLLM",
+      "BullMQ",
+      "AWS S3"
+    ],
+    "shipping": [
+      {
+        "date": "Nov 2026",
+        "title": "AI workspace: Tools tab",
+        "detail": "Manage agents, knowledge, skills and workflows right from the chat, with paged tool lists and a paginated file browser."
+      },
+      {
+        "date": "Nov 2026",
+        "title": "Parallel AI chats",
+        "detail": "Run several streaming conversations at once in tabs, each with its own draft, uploads and abort controller."
+      },
+      {
+        "date": "Nov 2026",
+        "title": "Email-triggered agent workflows",
+        "detail": "\"New email\" and \"reply received\" triggers scoped to chosen mail accounts. Agents run drafts-only, so nothing is sent unreviewed."
+      },
+      {
+        "date": "Oct 2026",
+        "title": "MCP access layer",
+        "detail": "Per-user API keys with grant-based RBAC, tenant guards on every tool call, admin key management and usage metrics."
+      }
+    ],
+    "caseStudies": ["enterprise-crm-ai-workspace", "payload-platform-mcp"]
+  },
+  "howIWork": {
+    "sectionTitle": "how i work",
+    "headline": "How I take a feature from idea to production",
+    "intro": "The same loop, whether it's a one-day fix or a multi-service feature. Each step below links to something I actually shipped.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Understand",
+        "body": "Start from the user's job, not the ticket. I read the existing code paths and data model before proposing anything, and write down what \"done\" means.",
+        "evidence": "e.g. traced how mail sync, backend and CRM UI interact before designing email-triggered workflows across all three"
+      },
+      {
+        "n": "02",
+        "title": "Design",
+        "body": "Sketch the data model, API contract and failure modes first. Pick the smallest design that handles tenancy, permissions and scale.",
+        "evidence": "e.g. one central MCP collection registry so tenant guards can't be forgotten tool by tool"
+      },
+      {
+        "n": "03",
+        "title": "Build",
+        "body": "Vertical slices: schema → endpoint → UI, shipped in small PRs. Typed end to end, reusing shared components instead of forking them.",
+        "evidence": "e.g. a reusable AI Summary panel, built once and dropped into contacts, companies, deals, tasks and work orders"
+      },
+      {
+        "n": "04",
+        "title": "Harden",
+        "body": "Assume input is hostile and models make mistakes. Validate at the edges, scope every query to the tenant, and give AI write actions a review step.",
+        "evidence": "e.g. fixed an IDOR in tenant filtering; agent email workflows run drafts-only"
+      },
+      {
+        "n": "05",
+        "title": "Ship",
+        "body": "PR review, CI build and a feature toggle when the blast radius is large. Roll out per company, watch errors, keep rollback cheap.",
+        "evidence": "e.g. automatic meeting summaries launched behind a per-company toggle"
+      },
+      {
+        "n": "06",
+        "title": "Iterate",
+        "body": "Measure, then optimise the slow parts. Usually that means moving work to the server, paginating, or queueing it.",
+        "evidence": "e.g. server-side aggregated email analytics, server-side pagination and one-click queued exports"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Security is a feature",
+        "body": "Tenant scoping, RBAC and input validation go in the first PR, not a follow-up."
+      },
+      {
+        "title": "AI with guardrails",
+        "body": "Agents get least-privilege tools, scoped data and human review for anything that writes or sends."
+      },
+      {
+        "title": "AI-assisted, human-owned",
+        "body": "I use Claude Code daily for exploration, refactors and reviews, and I own every line that ships."
+      },
+      {
+        "title": "Small PRs, clear notes",
+        "body": "Reviewable changes, descriptive commits and short write-ups so teammates can follow the why."
+      }
     ]
   },
   "skills": {
-    "sectionTitle": "Skills & Expertise",
-    "headline": "Technical Arsenal",
-    "description": "A comprehensive toolkit for building modern, scalable, and intelligent applications",
+    "sectionTitle": "toolbox",
+    "headline": "Tools I reach for",
+    "description": "Grouped by where they sit in the stack. Counts show how many projects and roles on this site use each one.",
     "categories": [
       {
-        "title": "Frontend Development",
-        "icon": "Code2",
-        "color": "from-blue-500 to-cyan-500",
+        "title": "Frontend",
         "items": [
-          { "name": "React.js" },
-          { "name": "Next.js" },
-          { "name": "Angular" },
-          { "name": "Tailwind CSS" },
-          { "name": "JavaScript" },
-          { "name": "TypeScript" },
-          { "name": "Flutter" }
+          "React.js",
+          "Next.js",
+          "TypeScript",
+          "JavaScript",
+          "Tailwind CSS",
+          "Redux",
+          "Zustand",
+          "TanStack Query",
+          "Angular",
+          "Flutter"
         ]
       },
       {
-        "title": "Backend Development",
-        "icon": "Database",
-        "color": "from-purple-500 to-pink-500",
+        "title": "Backend & data",
         "items": [
-          { "name": "Node.js" },
-          { "name": "Express.js 5" },
-          { "name": "Python FastAPI" },
-          { "name": ".NET Core API" },
-          { "name": "MongoDB" },
-          { "name": "MySQL" },
-          { "name": "SQL Server" },
-          { "name": "RESTful APIs" }
+          "Node.js",
+          "Express.js",
+          "Payload CMS",
+          "Python",
+          "FastAPI",
+          ".NET",
+          "MongoDB",
+          "PostgreSQL",
+          "MySQL",
+          "SQL Server",
+          "Redis"
         ]
       },
       {
-        "title": "AI & Data",
-        "icon": "Brain",
-        "color": "from-indigo-500 to-purple-500",
+        "title": "AI & LLM",
         "items": [
-          { "name": "LangGraph" },
-          { "name": "LangChain" },
-          { "name": "RAG Pipelines (RAPTOR)" },
-          { "name": "Multi-LLM Orchestration" },
-          { "name": "Pinecone (Vector DB)" },
-          { "name": "OpenAI / Anthropic APIs" },
-          { "name": "Document Processing" },
-          { "name": "Python" }
+          "LangGraph",
+          "LangChain",
+          "MCP",
+          "vLLM",
+          "LLM",
+          "Pinecone",
+          "RAG Chatbot",
+          "OpenAI"
         ]
       },
       {
-        "title": "Tools & Infrastructure",
-        "icon": "Wrench",
-        "color": "from-orange-500 to-red-500",
+        "title": "Infra & real-time",
         "items": [
-          { "name": "Git & GitHub" },
-          { "name": "Socket.io" },
-          { "name": "BullMQ / Redis" },
-          { "name": "Docker" },
-          { "name": "Stripe Integration" },
-          { "name": "SignalR" },
-          { "name": "Agile/Scrum" }
+          "Docker",
+          "AWS ECS",
+          "AWS S3",
+          "BullMQ",
+          "Socket.io",
+          "SignalR",
+          "Stripe",
+          "Firebase"
         ]
       }
     ],
     "otherSkills": [
-      "Redux",
-      "Redux Thunk",
-      "Zustand",
-      "TanStack Query",
-      "Material-UI",
-      "React Hooks",
-      "Styled Components",
-      "Axios",
-      "WebSockets",
-      "Recharts",
-      "Firebase",
-      "Pinecone",
-      "LangGraph",
-      "Stripe API",
-      "SAML SSO",
-      "Docker Compose",
-      "Mongoose",
       "Zod",
-      "Vite",
-      "BullMQ",
-      "Cross-Browser Compatibility",
-      "Firebase Cloud Firestore",
-      "Firebase Realtime Database",
+      "Mongoose",
+      "SAML SSO",
       "Google OAuth",
+      "Gmail API",
+      "Microsoft Graph",
       "Slack API",
-      "Microsoft Outlook API",
+      "Web Audio API",
+      "Server-Sent Events",
+      "WebSockets",
+      "Jest",
+      "Vite",
+      "Docker Compose",
+      "GitHub Actions",
+      "Sentry",
+      "PM2",
       "Figma",
-      "Postman"
+      "Postman",
+      "Claude Code"
     ]
   },
   "projects": {
-    "sectionTitle": "Portfolio",
-    "headline": "Featured Projects",
-    "description": "A showcase of innovative solutions combining cutting-edge technology with elegant design",
+    "sectionTitle": "work",
+    "headline": "Selected work",
+    "description": "Case studies from my current role, plus independent and earlier projects. Work done under NDA is described without naming the company or its customers.",
+    "categories": ["AI", "SaaS", "Real-time", "Web", "Mobile"],
     "items": [
       {
-        "id": "aegis",
-        "title": "Aegis — AI Customer Support Platform",
-        "features": [
-          "Designed and developed an AI-powered, multi-tenant customer support platform with RAG-based chatbot creation, real-time agent chat, and Stripe-powered SaaS billing.",
-          "Built a dual-store document indexing pipeline — raw pages are chunked and stored as hierarchical tree structures in MongoDB (Page Index), while leaf-node embeddings are simultaneously indexed into Pinecone for vector search.",
-          "Implemented an intelligent LangGraph-based query routing engine that classifies user queries, selects relevant documents via LLM reasoning, and traverses document trees to retrieve the most accurate context.",
-          "Enabled multi-LLM provider support with dynamic model switching across OpenAI, Anthropic, Google Gemini, Groq, and Ollama based on tenant configuration and cost considerations.",
-          "Engineered real-time chat functionality using Socket.io for live agent–customer conversation handoff with typing indicators and presence tracking.",
-          "Developed asynchronous background workers using BullMQ and ARQ for document embedding, email delivery, and cross-store ingestion without blocking API responses.",
-          "Implemented secure multi-tenant authentication with JWT + refresh tokens, SAML SSO, role-based access control, plan-based quota enforcement, and AES-256 encryption for tenant API keys.",
-          "Integrated Stripe for subscription billing with checkout session creation, webhook-driven plan activation, and usage-based quota management.",
-          "Designed a responsive Next.js admin dashboard with analytics charts, knowledge-base management, document upload (PDF, DOCX, web scraping), team invitations, and live conversation monitoring.",
-          "Implemented semantic search with hybrid retrieval combining tree traversal and vector similarity, with LLM-powered re-ranking to reduce hallucinations and improve contextual relevance.",
-          "Containerized all services with Docker Compose including health checks, resource limits, and inter-service networking for production-ready deployment."
+        "id": "enterprise-crm-ai-workspace",
+        "title": "Enterprise CRM: AI Workspace",
+        "subtitle": "AI chat, voice, agents and productivity tools inside a multi-tenant CRM",
+        "period": "Jul 2026 – Present",
+        "category": ["AI", "SaaS", "Web"],
+        "featured": true,
+        "confidential": true,
+        "highlights": [
+          "Parallel streaming AI chats with per-chat drafts",
+          "Voice: silence-aware dictation + gapless TTS",
+          "Record-aware agents with knowledge, skills & workflows"
         ],
-        "description": "Production-grade, multi-tenant AI customer support SaaS platform with 4-service distributed architecture — Next.js 16 dashboard, Express.js 5 API with 18+ controllers and 19 Mongoose models, Python FastAPI AI microservice with a 6-node LangGraph agent pipeline featuring RAPTOR-style RAG retrieval, multi-LLM routing (OpenAI, Anthropic, Gemini, Groq, Ollama), autonomous database tool execution with human approval gates, and an embeddable Vite/React chat widget with i18n. Includes Stripe billing, SAML SSO, Socket.io real-time chat, and BullMQ job queues.",
-        "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        "description": "AI-native features for a large multi-tenant B2B CRM used by enterprise sales, support and field-operations teams. I build the AI workspace (parallel streaming chats, voice, CRM-aware context, agents, knowledge and workflows) and productivity modules like Personal Notes and AI summaries, working across a Next.js frontend, a shared Payload CMS backend and a mail-sync service.",
+        "features": [
+          "Built multi-chat AI workspace tabs: several conversations stream in parallel, each with its own draft, in-flight uploads and abort controller, capped at five concurrent replies.",
+          "Added CRM record and ticket selection so agents answer with the right context, plus polished model and reasoning-mode pickers and private chat-history folders.",
+          "Shipped a Tools tab to manage agents, knowledge, skills and workflows from the chat, with paged tool lists and a paginated workspace file browser.",
+          "Added personal knowledge for AI agents and support for batched tool calls from a self-hosted vLLM model.",
+          "Built voice for the assistant: dictation that auto-sends after a silence window and a gapless text-to-speech audio queue.",
+          "Created a reusable AI Summary panel used on contacts, companies, deals, tasks and work orders.",
+          "Delivered Personal Notes: multi-page notes with tabs, folders and sorting, sharing, trash, task associations and PDF export.",
+          "Built email-triggered personal workflows (new email, reply received) with a mail-account selector, plus workflow deletion and a call-review workflow.",
+          "Improved data-heavy screens with server-side pagination, server-side aggregated email analytics, marketing-email quota checks and one-click queued exports.",
+          "Added S3 presigned uploads with size validation for chat files and images."
+        ],
+        "tags": [
+          "Next.js",
+          "React.js",
+          "TypeScript",
+          "Node.js",
+          "Payload CMS",
+          "MongoDB",
+          "vLLM",
+          "MCP",
+          "AWS S3"
+        ],
+        "libraries": [
+          "Redux Toolkit",
+          "Tailwind CSS",
+          "Server-Sent Events",
+          "Web Audio API",
+          "BullMQ",
+          "Gmail API",
+          "Microsoft Graph"
+        ],
+        "websiteLink": "",
+        "githubLink": "",
+        "caseStudy": {
+          "role": "Full Stack Developer: UI, API and access control end to end",
+          "team": "Multi-team product engineering org (~30 active contributors)",
+          "context": "The CRM is a large multi-tenant codebase (~190 routes, ~1,000 components) on a shared Payload CMS backend with 270+ collections. Every feature has to respect tenant isolation, role-based permissions and per-company configuration, and AI features must stay useful without overstepping what a user is allowed to see or do.",
+          "contributions": [
+            {
+              "title": "AI workspace",
+              "body": "Parallel multi-chat tabs, CRM record & ticket context, model and reasoning pickers, chat-history folders, a Tools tab for agents / knowledge / skills / workflows, and a paginated file browser."
+            },
+            {
+              "title": "Voice",
+              "body": "Dictation that auto-sends after silence, a TTS voice toggle and a Web Audio playback queue for gapless spoken replies."
+            },
+            {
+              "title": "Agents & workflows",
+              "body": "Personal knowledge for agents, batched vLLM tool calls, email-triggered personal workflows with account selection, workflow deletion and a call-review workflow."
+            },
+            {
+              "title": "Productivity modules",
+              "body": "Personal Notes (pages, folders, sharing, trash, task links, PDF export), reusable AI Summary panels, owner notifications after bulk assignment and clearer import-failure reports."
+            },
+            {
+              "title": "Performance",
+              "body": "Server-side pagination, server-side aggregated email performance, marketing-email quota and recipient checks, and queued exports."
+            }
+          ],
+          "challenges": [
+            {
+              "title": "Running several AI chats at once",
+              "problem": "Users wanted to keep long agent conversations going in parallel, but one global stream meant switching chats cancelled or cross-wired replies, and drafts were lost.",
+              "approach": "Gave every chat its own AbortController, stream state and draft (including uploads still in flight), shown as editor-style tabs. Capped concurrency at five streams and pruned tabs whose conversation no longer exists on the server.",
+              "result": "Long-running agent tasks run side by side without losing drafts or mixing responses."
+            },
+            {
+              "title": "Gapless, interruptible voice replies",
+              "problem": "Streamed text-to-speech chunks played with gaps, kept talking after the user interrupted, and browsers blocked audio not started by a gesture.",
+              "approach": "Built a Web Audio queue that schedules chunks back to back. Each reply gets a generation number so stale audio is dropped on interrupt, and the AudioContext is unlocked on the first user gesture. Paired it with dictation that auto-sends after a silence window.",
+              "result": "Hands-free, conversational use of the assistant."
+            },
+            {
+              "title": "Batched tool calls from a self-hosted model",
+              "problem": "The self-hosted vLLM model returned several tool calls in one turn, but the chat pipeline assumed they arrived one at a time.",
+              "approach": "Merged batched tool-call payloads on the backend and kept each call's ID intact through nested calls so every result maps back to the right request, then updated the chat UI to render them.",
+              "result": "Agents can gather several CRM records in a single step instead of many round trips."
+            }
+          ],
+          "architectureId": "crm-platform",
+          "platformContext": [
+            "Shared Payload CMS backend (270+ collections, ~340 endpoints) serving several apps",
+            "Edge middleware with JWT verification and role / scope route maps",
+            "Redis caching and pre-warmed dashboard queries",
+            "Zero-downtime PM2 deploys with health checks and rollback scripts",
+            "Third-party application security assessment mapped to OWASP ASVS"
+          ]
+        }
+      },
+      {
+        "id": "payload-platform-mcp",
+        "title": "Multi-tenant Payload Platform & MCP Layer",
+        "subtitle": "Safe AI tool access, AI pipelines and APIs on a shared headless backend",
+        "period": "Jul 2026 – Present",
+        "category": ["AI", "SaaS"],
+        "featured": true,
+        "confidential": true,
+        "highlights": [
+          "Per-user API keys with grant-based RBAC",
+          "Tenant guards on every MCP tool call",
+          "Meeting-summary & email-workflow pipelines"
+        ],
+        "description": "The shared backend behind an enterprise CRM suite: Payload CMS 3 on Next.js 16 and MongoDB, with 270+ collections and ~340 custom endpoints. I built much of its Model Context Protocol (MCP) layer, the interface AI agents use to read and write CRM data, with per-user API keys, grant-based RBAC and tenant guards. I also built AI pipelines (meeting summaries, voice, email-triggered agent workflows) and the APIs behind many CRM features.",
+        "features": [
+          "Implemented per-user MCP API keys that grant specific tools, required grants for every MCP role, and added a grant-options endpoint and text limits.",
+          "Centralised MCP collections behind one registry with tenant guards, and aligned scopes and folder ownership.",
+          "Migrated custom MCP tools onto Payload's official MCP plugin defaults, and added function tools with JSON-schema → Zod validation.",
+          "Built MCP tools for CRM record search with guardrails, inbox email management and search, global search, data import, activity history, meetings, associations and scorecard history.",
+          "Added key-admin access, global key management for admins, per-key usage metrics and a built-in model usage endpoint, with UIs in two admin apps.",
+          "Built an automatic meeting-summary pipeline: recordings → chunked transcripts → vLLM summaries filed as notes, behind a per-company toggle.",
+          "Added knowledge bases and playbooks to agent runs, personal workflows for received email and replies with drafts-only runs, and owner-based sharing for AI skills.",
+          "Built work-summary and AI-summary APIs, marketing-email quota / performance / deliverability endpoints and a paginated teams API.",
+          "Fixed an IDOR in tenant filtering and added a support privilege level; blocked edits to sent marketing emails and limited relationship depth on notes."
+        ],
+        "tags": [
+          "Payload CMS",
+          "Next.js",
+          "Node.js",
+          "TypeScript",
+          "MongoDB",
+          "MCP",
+          "vLLM",
+          "Zod"
+        ],
+        "libraries": [
+          "Payload MCP plugin",
+          "JSON Schema",
+          "BullMQ",
+          "Express.js",
+          "Gmail API",
+          "Microsoft Graph"
+        ],
+        "websiteLink": "",
+        "githubLink": "",
+        "caseStudy": {
+          "role": "Full Stack Developer: MCP layer, AI pipelines and CRM APIs",
+          "team": "Shared backend team serving CRM, admin and contractor-management apps",
+          "context": "Several apps and AI agents share one backend. Letting an LLM call tools against that data safely means every call must be authenticated, scoped to the right company, limited to what that user may access, and safe to show back to the model.",
+          "contributions": [
+            {
+              "title": "MCP access control",
+              "body": "Per-user API keys with tool grants, RBAC across all roles, a central collection registry with tenant guards, admin key management and usage metrics."
+            },
+            {
+              "title": "MCP tools",
+              "body": "Moved custom tools onto the official plugin; added function tools (JSON-schema → Zod), record search with guardrails, inbox, global search, import, activities, meetings and associations."
+            },
+            {
+              "title": "AI pipelines",
+              "body": "Meeting-summary pipeline with chunking and prompt tuning, vLLM voice-assistant behaviour, knowledge bases & playbooks in agent runs, and email-triggered personal workflows."
+            },
+            {
+              "title": "CRM APIs",
+              "body": "Work-summary and AI-summary endpoints, marketing-email quota / performance / deliverability, paginated teams, and personal notes / folders / pages with deletion safeguards."
+            },
+            {
+              "title": "Security fixes",
+              "body": "Fixed an IDOR in tenant filtering, added a support privilege level, blocked edits to sent marketing emails and capped relationship depth."
+            }
+          ],
+          "challenges": [
+            {
+              "title": "Letting AI agents touch tenant data safely",
+              "problem": "Agents call the same tools for every company. One missing filter would let a prompt read or write another tenant's records.",
+              "approach": "Put every collection behind one registry and added tenant guards that check company scope on reads and on nested writes. Every role now needs explicit API-key grants, grant options come from what the key holder can access, and internal record links are kept out of tool output.",
+              "result": "Each tool call runs with the caller's own permissions and company scope, and admins can see usage per key."
+            },
+            {
+              "title": "Summarising long meetings with a self-hosted model",
+              "problem": "Hour-long transcripts exceed the self-hosted model's context window and produced uneven, generic summaries.",
+              "approach": "Chunked transcripts, summarised them in stages with tuned prompts, attached the recording link, and filed the result as a note on the related CRM records, gated by a per-company toggle.",
+              "result": "Recorded meetings get searchable summaries without anyone taking notes."
+            },
+            {
+              "title": "Email-triggered agents across three services",
+              "problem": "Users wanted agents to react to incoming mail (\"when a client replies, draft a follow-up\"), but mail sync lived in a separate service.",
+              "approach": "The mail service queues workflow jobs for new mail and replies, scoped to the user's selected accounts. The backend validates those accounts, adds knowledge bases and playbooks to the agent run, and runs it drafts-only. The CRM UI exposes triggers and the account selector.",
+              "result": "Personal automations that are safe by default: nothing is sent without review."
+            }
+          ],
+          "architectureId": "mcp-layer",
+          "platformContext": [
+            "Payload CMS 3 on Next.js 16 and MongoDB, with reads on secondaries and transactions on the primary",
+            "Transactional outbox → RabbitMQ for reliable cross-service events",
+            "Per-tenant data lake with REST / SOAP / GraphQL / SFTP connectors",
+            "PM2 cluster with zero-downtime reloads",
+            "Live Payload v2 → v3 migration with a database compatibility shim"
+          ]
+        }
+      },
+      {
+        "id": "aegis",
+        "title": "Aegis: AI Customer Support Platform",
+        "subtitle": "Multi-tenant AI support SaaS with tree-based RAG and multi-LLM routing",
+        "period": "Mar 2026 – Present",
+        "category": ["AI", "SaaS", "Real-time"],
+        "featured": true,
+        "confidential": false,
+        "highlights": [
+          "6-node LangGraph agent with RAPTOR-style retrieval",
+          "Multi-LLM routing across 5 providers",
+          "Embeddable widget, Stripe billing, SAML SSO"
+        ],
+        "description": "Production-grade, multi-tenant AI customer support SaaS with a 4-service architecture: a Next.js 16 dashboard, an Express.js 5 API with 18+ controllers and 19 Mongoose models, and a Python FastAPI AI microservice running a 6-node LangGraph agent with RAPTOR-style RAG retrieval, multi-LLM routing (OpenAI, Anthropic, Gemini, Groq, Ollama) and database tool execution behind human approval gates. Also includes an embeddable Vite/React chat widget with i18n, Stripe billing, SAML SSO, Socket.io real-time chat and BullMQ job queues.",
+        "features": [
+          "Designed and built an AI-powered, multi-tenant customer support platform with RAG-based chatbot creation, real-time agent chat and Stripe-powered SaaS billing.",
+          "Built a dual-store document indexing pipeline: raw pages are chunked into hierarchical trees in MongoDB (Page Index), while leaf-node embeddings are indexed into Pinecone for vector search.",
+          "Implemented a LangGraph query-routing engine that classifies queries, selects relevant documents via LLM reasoning and traverses document trees for the most accurate context.",
+          "Enabled multi-LLM support with dynamic model switching across OpenAI, Anthropic, Google Gemini, Groq and Ollama based on tenant configuration and cost.",
+          "Engineered real-time chat with Socket.io for live agent–customer handoff, typing indicators and presence tracking.",
+          "Built background workers with BullMQ and ARQ for embedding, email delivery and cross-store ingestion without blocking API responses.",
+          "Implemented secure multi-tenant auth with JWT + refresh tokens, SAML SSO, RBAC, plan-based quotas and AES-256 encryption for tenant API keys.",
+          "Integrated Stripe subscription billing with checkout sessions, webhook-driven plan activation and usage-based quotas.",
+          "Implemented hybrid retrieval combining tree traversal and vector similarity, with LLM re-ranking to reduce hallucinations.",
+          "Containerised all services with Docker Compose including health checks, resource limits and inter-service networking."
+        ],
         "tags": [
           "Next.js",
           "React.js",
@@ -191,99 +517,116 @@
           "Socket.io"
         ],
         "libraries": [
-          "React Hooks",
-          "Redux",
-          "TanStack Query",
           "Zustand",
-          "Framer Motion",
-          "Axios",
+          "TanStack Query",
           "Tailwind CSS",
-          "Material-UI",
           "BullMQ",
           "ARQ",
           "SAML SSO",
           "Google OAuth",
-          "AWS Bucket",
+          "AWS S3",
           "Vite",
           "NumPy",
-          "Pandas",
-          "Cross-Browser Compatibility"
+          "Pandas"
         ],
-        "gradient": "from-blue-500 to-purple-600",
         "websiteLink": "",
-        "githubLink": ""
+        "githubLink": "",
+        "caseStudy": {
+          "role": "Solo builder: product, architecture, frontend, backend, AI and infra",
+          "team": "Independent project",
+          "context": "Support teams want an AI agent that answers from their own docs, hands off to humans in real time, and can look up live account data, without hallucinating or leaking one tenant's data to another.",
+          "contributions": [
+            {
+              "title": "AI service",
+              "body": "FastAPI microservice with a 6-node LangGraph pipeline: classify → select documents → traverse trees → retrieve vectors → re-rank → answer."
+            },
+            {
+              "title": "Retrieval",
+              "body": "Dual-store indexing (page trees in MongoDB, leaf embeddings in Pinecone) with hybrid retrieval and LLM re-ranking."
+            },
+            {
+              "title": "Platform",
+              "body": "Express 5 API, Next.js 16 dashboard, embeddable widget, Socket.io handoff, Stripe billing, SAML SSO and quotas."
+            },
+            {
+              "title": "Agent tools",
+              "body": "Natural-language DB tool access across PostgreSQL, MySQL and MongoDB with parameterised queries and human approval gates."
+            }
+          ],
+          "challenges": [
+            {
+              "title": "Accurate answers from long, structured docs",
+              "problem": "Flat chunk-and-embed retrieval lost document structure, so answers mixed unrelated sections.",
+              "approach": "Indexed pages as hierarchical trees (RAPTOR-style) alongside leaf embeddings, let the LLM pick documents and walk the tree, then re-ranked the combined candidates.",
+              "result": "More grounded answers with clearer sources and fewer hallucinations."
+            },
+            {
+              "title": "Letting an agent query live databases",
+              "problem": "Tenants wanted the bot to look up orders and accounts, but free-form SQL from an LLM is a security risk.",
+              "approach": "Exposed typed tools that build parameterised queries, scoped to tenant-configured connections, and required human approval before execution.",
+              "result": "Live data in answers, without handing the model raw database access."
+            }
+          ],
+          "architectureId": "aegis",
+          "platformContext": []
+        }
       },
       {
         "id": "rag-chatbot",
         "title": "RAG ChatBot",
+        "subtitle": "Document Q&A with per-user vector stores and model switching",
+        "period": "2025",
+        "category": ["AI", "Web"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "Full-stack AI chatbot with dynamic model switching across providers, a personal vector store per user, live file upload and document processing during conversations, and Pinecone-powered semantic search. Modular services for chat persistence, document parsing (PDF, DOCX, web) and chunking, behind a clean API layer.",
         "features": [
-          "Designed and developed an advanced Retrieval-Augmented Generation (RAG) chatbot for intelligent question answering over structured and unstructured data.",
-          "Implemented LLM model switching, enabling dynamic selection of language models based on use case, performance, and cost considerations.",
-          "Built user-specific vector stores for personalized responses while maintaining a shared global knowledge base for common contextual retrieval.",
-          "Integrated document upload during live chat, allowing real-time ingestion, embedding, and querying of PDFs and text files.",
-          "Implemented semantic search using vector databases to retrieve the most relevant contextual information and improve response accuracy.",
-          "Developed a scalable FastAPI backend to manage embeddings, retrieval pipelines, chat orchestration, and secure API communication.",
-          "Designed a modern, responsive Next.js frontend with real-time chat updates and smooth user experience.",
-          "Used MongoDB to store chat history, conversation metadata, user preferences, and document references.",
-          "Built a chat memory and session management system to preserve conversational context across multiple interactions.",
-          "Implemented dynamic prompt customization, allowing users to modify system prompts in real time to control tone, behavior, and response style of the LLM.",
-          "Optimized prompt engineering and retrieval pipelines to reduce hallucinations and enhance contextual relevance.",
-          "Delivered an enterprise-ready AI assistant capable of document intelligence, personal data recall, and contextual reasoning."
+          "Designed and built a Retrieval-Augmented Generation (RAG) chatbot for question answering over structured and unstructured data.",
+          "Implemented LLM model switching based on use case, performance and cost.",
+          "Built user-specific vector stores for personalised responses alongside a shared global knowledge base.",
+          "Integrated document upload during live chat for real-time ingestion, embedding and querying of PDFs and text files.",
+          "Developed a FastAPI backend to manage embeddings, retrieval pipelines, chat orchestration and secure API communication.",
+          "Built chat memory and session management to preserve context across conversations.",
+          "Implemented dynamic system-prompt customisation to control tone and behaviour in real time."
         ],
-        "description": "Full-stack AI chatbot platform with dynamic LLM model switching across multiple providers, personalized vector data stores per user, real-time file upload and document processing during conversations, and Pinecone-powered semantic search with context-aware retrieval. Features modular service architecture with separate chat persistence, document parsing pipeline (PDF, DOCX, web), intelligent chunking strategies, and a clean API layer for seamless frontend integration.",
-        "image": "https://images.unsplash.com/photo-1708373100061-f75279dbaa7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhaSUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2V8ZW58MXx8fHwxNzY0ODI0OTg3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "tags": [
           "Next.js",
           "React.js",
-          "Node.js",
           "Python",
           "FastAPI",
           "LLM",
           "LangChain",
           "Pinecone",
-          "Vector Databases",
           "MongoDB",
           "Redis",
           "Docker",
-          "Socket.io",
           "OpenAI"
         ],
-        "libraries": [
-          "Material-UI",
-          "Tailwind CSS",
-          "Radix UI",
-          "SWR",
-          "Framer Motion",
-          "React Hooks",
-          "Redux",
-          "BullMQ",
-          "SAML SSO",
-          "Google OAuth",
-          "AWS Bucket",
-          "Vite",
-          "NumPy",
-          "Pandas",
-          "Cross-Browser Compatibility"
-        ],
-        "gradient": "from-blue-500 to-cyan-500"
+        "libraries": ["Tailwind CSS", "Radix UI", "SWR", "Framer Motion"],
+        "websiteLink": "",
+        "githubLink": ""
       },
       {
         "id": "status-page",
         "title": "Status Page",
+        "subtitle": "Real-time monitoring and multi-channel incident alerts",
+        "period": "2025",
+        "category": ["Real-time", "SaaS"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "Enterprise real-time monitoring and notification platform built with .NET Core and Angular. SignalR live status updates, multi-channel alert routing (email, SMS, push), a Slack slash command for creating and managing incidents, granular RBAC and configurable dashboards, plus an embedded Python RAG assistant for natural-language status questions.",
         "features": [
-          "Designed and implemented a real-time notification system for transactional and event-driven alerts via email, SMS, and in-app push notifications.",
-          "Built REST APIs in C# and ASP.NET MVC to manage notification templates and message delivery workflows.",
-          "Integrated SignalR and topic-based messaging for instant updates and real-time communication.",
-          "Configured personalized notifications based on user preferences and event triggers (e.g., order updates, promotions, security alerts).",
-          "Connected with SQL Server to track notification states (sent, pending, failed) and ensure reliable logging and auditing.",
-          "Developed an admin dashboard with retry mechanisms, delivery metrics, and analytics for system monitoring.",
-          "Created a Slack slash command integration to update monitoring lists and record incidents directly from Slack.",
-          "Implemented a dynamic dashboard with customizable charts and layouts for improved observability.",
-          "Applied role-based access control (RBAC) to secure critical features and manage user/admin permissions.",
-          "Integrated a custom RAG (Retrieval-Augmented Generation) chatbot, developed in Python, into the StatusPage as an AI-powered assistant."
+          "Built a real-time notification system for transactional and event-driven alerts via email, SMS and in-app push.",
+          "Built REST APIs in C# / ASP.NET to manage notification templates and delivery workflows.",
+          "Integrated SignalR and topic-based messaging for instant updates.",
+          "Tracked notification states (sent, pending, failed) in SQL Server for reliable auditing.",
+          "Developed an admin dashboard with retries, delivery metrics and analytics.",
+          "Created a Slack slash command to update monitors and record incidents directly from Slack.",
+          "Applied RBAC to secure critical features.",
+          "Integrated a custom Python RAG chatbot as an AI status assistant."
         ],
-        "description": "Enterprise-grade real-time monitoring and notification platform built with .NET Core and Angular. Features SignalR-powered live status updates, multi-channel alert routing (email, SMS, push notifications), Slack slash command integration for Incident creation & manage, RBAC with granular permission controls, and dynamic dashboards with configurable chart layouts. Includes an embedded Python RAG chatbot for intelligent system health queries and natural-language outage status retrieval.",
-        "image": "https://images.unsplash.com/photo-1651684195895-38708dc94cfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkZXZlbG9wZXIlMjB3b3Jrc3BhY2UlMjBsYXB0b3B8ZW58MXx8fHwxNzY0ODYxMzk1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "tags": [
           "Angular",
           ".NET",
@@ -292,256 +635,185 @@
           "SQL Server",
           "PostgreSQL",
           "Pinecone",
-          "WebSockets",
           "SignalR",
           "RAG Chatbot",
-          "SAML SSO",
-          "Slack API",
-          "RBAC"
+          "Slack API"
         ],
-        "libraries": ["Chart.js", "Material-UI", "Bootstrap", "RxJS", "NgRx"],
-        "gradient": "from-indigo-500 to-purple-500",
+        "libraries": ["Chart.js", "RxJS", "NgRx", "SAML SSO"],
         "websiteLink": "",
         "githubLink": ""
       },
       {
         "id": "mufasa",
         "title": "MUFASA",
+        "subtitle": "Stock & trading management with Outlook automation",
+        "period": "2025",
+        "category": ["Web"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "Full-stack stock and trading management system with Microsoft Outlook integration for automated email workflows, dynamic email tagging and communication tracking. Angular dashboards for portfolio monitoring, a .NET service layer and MySQL schemas designed for financial transactions and multi-user data isolation.",
         "features": [
-          "Developed and maintained a full-stack application with core modules for stock and trading management.",
-          "Integrated Microsoft Outlook for seamless email communication and automated workflows.",
-          "Implemented dynamic email tagging and advanced mailing features to improve communication efficiency.",
-          "Designed and optimized MySQL database schemas for managing user data, stock records, and financial transactions.",
-          "Built responsive Angular front-end dashboards to deliver real-time insights into stock and trading activities.",
-          "Developed secure DotNet backend services to handle business logic, API integrations, and data synchronization."
+          "Built and maintained core modules for stock and trading management.",
+          "Integrated Microsoft Outlook for automated email workflows.",
+          "Implemented dynamic email tagging and advanced mailing features.",
+          "Designed and optimised MySQL schemas for users, stock records and transactions.",
+          "Built responsive Angular dashboards for trading insights.",
+          "Developed secure .NET services for business logic, integrations and data sync."
         ],
-        "description": "Full-stack stock and trading management system with deep Microsoft Outlook integration for automated email workflows, dynamic email tagging, and communication tracking. Features real-time Angular dashboards for portfolio monitoring and trade insights, RESTful Node.js API layer, and optimized MySQL database schemas designed for high-frequency financial transaction processing and multi-user data isolation.",
-        "image": "https://images.unsplash.com/photo-1579225663317-c0251b4369bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdG9jayUyMHRyYWRpbmclMjBjaGFydHxlbnwxfHx8fDE3NjQ4Njc5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-        "tags": [
-          "Angular",
-          ".NET",
-          "MySQL",
-          "REST APIs",
-          "Outlook API",
-          "Financial Data"
-        ],
-        "libraries": ["Material-UI", "RxJS", "Moment.js", "Lodash"],
-        "gradient": "from-purple-500 to-pink-500",
+        "tags": ["Angular", ".NET", "MySQL", "Microsoft Graph"],
+        "libraries": ["RxJS", "Moment.js", "Lodash"],
         "websiteLink": "",
         "githubLink": ""
       },
       {
         "id": "connection-ai",
         "title": "Connection AI",
+        "subtitle": "Pharma communications with PDF data extraction",
+        "period": "2024",
+        "category": ["Web"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "Healthcare communications platform for pharmaceutical workflows: document upload, PDF data extraction and structured data management. Built with Next.js and Redux Thunk for predictable state across multi-step workflows, with a responsive Tailwind UI tuned for data entry and review.",
         "features": [
-          "Developed a responsive front-end application for managing pharma-related chats and PDF documents.",
-          "Implemented functionality to upload, read, and extract data from PDFs for seamless data access.",
-          "Used Redux Thunk for state management and handling asynchronous logic in complex workflows.",
-          "Recreated and optimized the UI with Tailwind CSS, ensuring a clean and user-friendly design.",
-          "Integrated APIs with the front-end to support chat features, document management, and real-time updates."
+          "Built a responsive front end for managing pharma-related chats and PDF documents.",
+          "Implemented upload, reading and extraction of PDF data.",
+          "Used Redux Thunk to manage async logic in complex workflows.",
+          "Rebuilt and optimised the UI with Tailwind CSS.",
+          "Integrated APIs for chat, document management and real-time updates."
         ],
-        "description": "Healthcare communications platform for pharmaceutical workflows — enabling document upload, intelligent PDF data extraction, and structured data management. Built with Next.js and Redux Thunk for predictable state management across complex multi-step workflows, seamless REST API integration with backend processing engines, and a polished responsive UI with Tailwind CSS optimized for clinical data entry and review workflows.",
-        "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwaGFybWElMjBoZWFsdGhjYXJlfGVufDF8fHx8MTc2NDg2Nzk1OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-        "tags": [
-          "Next.js",
-          "Tailwind CSS",
-          "Redux",
-          "PDF Processing",
-          "REST APIs",
-          "Healthcare"
-        ],
-        "libraries": ["Material-UI", "Redux Toolkit", "PDF.js", "Axios"],
-        "gradient": "from-cyan-500 to-teal-500",
+        "tags": ["Next.js", "Tailwind CSS", "Redux"],
+        "libraries": ["Redux Toolkit", "PDF.js", "Axios"],
         "websiteLink": "",
         "githubLink": ""
       },
       {
         "id": "photo-gallery",
         "title": "Photo Gallery",
+        "subtitle": "Social photo sharing with real-time chat",
+        "period": "2023",
+        "category": ["Web", "Real-time"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "Social photo-sharing platform with Google OAuth, friend discovery and following, privacy controls for public/private uploads, and real-time chat. Includes a media editor, likes and nested comments, search and filtering, and Firebase Cloud Storage with real-time sync.",
         "features": [
-          "Built a social photo-sharing platform featuring Google OAuth authentication for secure sign-in.",
-          "Implemented a friend discovery and following system with granular privacy controls for public/private uploads.",
-          "Developed real-time chat between users alongside a rich media editor for photos and videos.",
-          "Created Instagram-inspired engagement mechanics with likes and nested comment threads.",
-          "Added advanced filtering and search functionality for easy content discovery.",
-          "Integrated Firebase Cloud Storage with real-time synchronization for instant content updates."
+          "Built Google OAuth sign-in.",
+          "Implemented friend discovery and following with public/private privacy controls.",
+          "Developed real-time chat and a media editor for photos and videos.",
+          "Created likes and nested comment threads.",
+          "Added filtering and search for content discovery.",
+          "Integrated Firebase Cloud Storage with real-time synchronisation."
         ],
-        "description": "Social photo-sharing platform with Google OAuth authentication, friend discovery and following system, granular privacy controls for public/private uploads, and real-time chat between users. Features a rich media editor for photos and videos, Instagram-inspired engagement mechanics with likes and nested comment threads, advanced filtering and search, and Firebase Cloud Storage with real-time synchronization for instant content updates.",
-        "image": "https://images.unsplash.com/photo-1591626282140-8ad79731e858?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwaG90byUyMGdhbGxlcnklMjBzb2NpYWx8ZW58MXx8fHwxNzY0ODY3OTU4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-        "tags": [
-          "Next.js",
-          "Firebase",
-          "Tailwind CSS",
-          "Google OAuth",
-          "Realtime DB",
-          "Cloud Storage"
-        ],
-        "libraries": [
-          "Framer Motion",
-          "React Hook Form",
-          "Zod",
-          "Lucide React",
-          "Firebase Cloud Firestore",
-          "Firebase Realtime Database"
-        ],
-        "gradient": "from-orange-500 to-red-500",
+        "tags": ["Next.js", "Firebase", "Tailwind CSS", "Google OAuth"],
+        "libraries": ["Framer Motion", "React Hook Form", "Zod", "Lucide React"],
         "websiteLink": "",
         "githubLink": "https://github.com/nitinkanzariya/Reveal-Your-Life"
       },
       {
         "id": "hospital-management-system",
         "title": "Hospital Management System",
+        "subtitle": "Cross-platform app for patients and doctors",
+        "period": "2023",
+        "category": ["Mobile"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "Cross-platform healthcare app for patients and doctors: appointment scheduling, digital medical records, prescription tracking and automated health reports. Built with Flutter, secured with Google Authentication, and powered by Firebase Firestore for real-time, offline-capable sync, with in-app patient–doctor chat.",
         "features": [
-          "Designed a cross-platform healthcare application serving both patients and doctors.",
-          "Built appointment scheduling, digital medical records management, and prescription tracking features.",
+          "Designed a cross-platform app serving patients and doctors.",
+          "Built appointment scheduling, medical records and prescription tracking.",
           "Automated health reporting and secured access with Google Authentication.",
-          "Built with Flutter for native-quality cross-device experiences.",
-          "Powered by Firebase Cloud Firestore for real-time data synchronization and offline-capable operation.",
-          "Included an integrated real-time chat system for direct patient-doctor communication."
+          "Used Firebase Firestore for real-time, offline-capable sync.",
+          "Built real-time patient–doctor chat."
         ],
-        "description": "Cross-platform healthcare application serving both patients and doctors — featuring appointment scheduling, digital medical records management, prescription tracking, and automated health reporting. Built with Flutter for native-quality cross-device experiences, secured with Google Authentication, and powered by Firebase Cloud Firestore for real-time data synchronization and offline-capable operation. Includes an integrated real-time chat system for patient-doctor communication.",
-        "image": "https://images.unsplash.com/photo-1654762930571-dcf2ebc11542?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob3NwaXRhbCUyMG1lZGljYWwlMjB0ZWNofGVufDF8fHx8MTc2NDg2Nzk1OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
-        "tags": [
-          "Flutter",
-          "Firebase",
-          "Google Auth",
-          "Realtime DB",
-          "Cross-platform"
-        ],
-        "libraries": ["Firebase Cloud Firestore", "Firebase Realtime Database"],
-        "gradient": "from-green-500 to-teal-500",
+        "tags": ["Flutter", "Firebase", "Google OAuth"],
+        "libraries": ["Cloud Firestore", "Firebase Realtime Database"],
         "websiteLink": "",
         "githubLink": ""
       },
       {
         "id": "portfolio-website",
-        "title": "Personal Portfolio Website",
+        "title": "This Portfolio",
+        "subtitle": "Engineer's-notebook portfolio with ⌘K search and an AI guide",
+        "period": "2026",
+        "category": ["Web", "AI"],
+        "featured": false,
+        "confidential": false,
+        "highlights": [],
+        "description": "The site you're on: Next.js 16 + React 19 with statically generated pages from one typed JSON content file, a ⌘K command palette, interactive architecture diagrams, filterable projects, and an \"Ask about me\" assistant that streams answers from Google Gemini, grounded in the site content and rate limited.",
         "features": [
-          "Designed and developed a modern, responsive developer portfolio using Next.js 15 with App Router and React 19 Server Components for optimized performance and SEO.",
-          "Implemented a custom interactive cursor effect with smooth CSS transitions, hover-aware scaling, and blend-mode visuals for a premium browsing experience.",
-          "Built a fully functional contact form with server-side Nodemailer integration via Next.js API routes for direct email delivery without third-party form services.",
-          "Created rich scroll-triggered animations and section transitions using Framer Motion, including staggered reveals, parallax effects, and micro-interactions.",
-          "Developed a comprehensive component library with Radix UI primitives and custom-styled elements for consistent, accessible UI across all sections.",
-          "Engineered a data-driven architecture with a centralized JSON content system, enabling easy content updates without touching component code.",
-          "Implemented dark-themed glassmorphism design with gradient accents, backdrop blur effects, and layered card compositions for a premium visual identity.",
-          "Built dedicated project detail pages and experience timeline with dynamic routing, tag-based tech filtering, and expandable feature lists.",
-          "Optimized for SEO with semantic HTML, proper meta tags, structured heading hierarchy, and fast load times through Next.js static optimization.",
-          "Ensured full responsiveness across all breakpoints with mobile-first design, collapsible navigation, and touch-friendly interactions."
+          "Built every page statically from a single typed content file: projects, case studies, tech pages and the sitemap.",
+          "Added a ⌘K command palette for navigating sections, projects and technologies.",
+          "Built an \"Ask about me\" assistant: a streaming Gemini API route with a knowledge prompt built from the site content, per-IP rate limiting and a safe client-side renderer.",
+          "Drew interactive SVG architecture diagrams from data, keyboard accessible with a list fallback on small screens.",
+          "Built a contact form with server-side Nodemailer, HTML escaping, a honeypot and rate limiting.",
+          "Supports light/dark themes and reduced-motion preferences."
         ],
-        "description": "A modern, high-performance developer portfolio built with Next.js 15, React 19, and TypeScript — featuring a custom interactive cursor, Framer Motion animations, glassmorphism design, server-side contact form with Nodemailer, Radix UI component library, and a data-driven JSON content architecture for easy maintenance. Fully responsive with dark-themed aesthetics, scroll-triggered transitions, and SEO-optimized pages.",
-        "image": "https://images.unsplash.com/photo-1545665277-5b012735e5ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-        "tags": [
-          "Next.js",
-          "React 19",
-          "TypeScript",
-          "Tailwind CSS",
-          "Framer Motion",
-          "Nodemailer",
-          "Radix UI",
-          "Responsive Design"
-        ],
-        "libraries": [
-          "Lucide React",
-          "React Hook Form",
-          "Sonner",
-          "Next Themes",
-          "Class Variance Authority",
-          "Tailwind Merge",
-          "Embla Carousel",
-          "Recharts"
-        ],
-        "gradient": "from-emerald-500 to-cyan-500",
+        "tags": ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "LLM", "Gemini API"],
+        "libraries": ["Motion", "cmdk", "Radix UI", "Google Gen AI SDK", "Nodemailer"],
         "websiteLink": "https://nitinkanzariya.vercel.app/",
         "githubLink": "https://github.com/nitinkanzariya/nitinkanzariya"
       }
-    ],
-    "cta": "View All Projects"
-  },
-  "services": {
-    "sectionTitle": "What I Bring",
-    "headline": "Core Engineering Strengths",
-    "description": "Deep expertise across the full stack — from interactive frontends to production AI pipelines and real-time infrastructure",
-    "items": [
-      {
-        "title": "Full Stack Web Development",
-        "description": "End-to-end web application development from database design to polished frontends. I build production-ready systems using React 19, Next.js 16, Angular, Node.js/Express, Python FastAPI, and .NET Core — with a focus on clean architecture, type safety with TypeScript, and scalable database design. From multi-tenant SaaS platforms to real-time dashboards, I deliver maintainable, performant applications that are ready for growth.",
-        "features": [
-          "Responsive SPAs & SSR",
-          "RESTful API Design",
-          "Database Architecture",
-          "Multi-tenant Systems",
-          "Cloud Deployment",
-          "CI/CD Pipelines"
-        ],
-        "gradient": "from-blue-500 to-cyan-500",
-        "icon": "Code"
-      },
-      {
-        "title": "AI RAG Platform Development",
-        "description": "I build production AI systems — not prototypes. My expertise covers RAPTOR-style tree-based RAG pipelines, LangGraph agent orchestration, multi-LLM routing across OpenAI, Anthropic, Google Gemini, and Groq, vector database integration with Pinecone, and agentic tool-calling with human-in-the-loop approval. I handle the full lifecycle: document ingestion, intelligent chunking, embedding, semantic retrieval, re-ranking, and response synthesis.",
-        "features": [
-          "LangGraph Agent Pipelines",
-          "Multi-LLM Orchestration",
-          "RAPTOR Tree Indexing",
-          "Pinecone Vector Search",
-          "Document Processing",
-          "Human Approval Gates"
-        ],
-        "gradient": "from-purple-500 to-pink-500",
-        "icon": "Brain"
-      },
-      {
-        "title": "Real-time Systems & Infrastructure",
-        "description": "High-performance real-time applications with Socket.io, SignalR, and Firebase. I implement WebSocket-based live chat with JWT authentication, event-driven architectures with BullMQ job queues, multi-channel notification routing, and background task processing. My systems handle concurrent connections at scale with proper room management, presence tracking, and graceful degradation.",
-        "features": [
-          "Socket.io / SignalR",
-          "BullMQ Job Queues",
-          "Live Chat Systems",
-          "Event-driven Architecture",
-          "Multi-channel Notifications",
-          "Background Workers"
-        ],
-        "gradient": "from-orange-500 to-red-500",
-        "icon": "Zap"
-      },
-      {
-        "title": "API & Backend Architecture",
-        "description": "Secure, scalable backend systems built for real-world production loads. I design RESTful APIs with Express.js 5 and FastAPI, implement JWT authentication with httpOnly cookies and token rotation, build multi-tenant data isolation across Mongoose/MongoDB schemas, integrate Stripe for billing, and set up SAML SSO for enterprise clients. My backends include rate limiting, request validation with Zod, webhook delivery, and comprehensive error handling.",
-        "features": [
-          "Express.js 5 / FastAPI APIs",
-          "JWT + SAML SSO",
-          "Stripe Billing",
-          "Multi-tenant Isolation",
-          "Zod Validation",
-          "Webhook Systems"
-        ],
-        "gradient": "from-indigo-500 to-purple-500",
-        "icon": "Database"
-      }
-    ],
-    "cta": {
-      "headline": "Ready to Start Your Project?",
-      "description": "Let's collaborate to create something exceptional. Whether you need a complete web application, an AI-powered solution, or just want to discuss your ideas, I'm here to help.",
-      "button": "Get in Touch"
-    }
+    ]
   },
   "experience": {
-    "sectionTitle": "Experience",
-    "headline": "Professional Journey",
-    "description": "My career progression and key achievements in software development",
+    "sectionTitle": "experience",
+    "headline": "Where I've worked",
+    "description": "From enterprise client projects to building AI platforms. Each role added a layer of the stack.",
     "items": [
+      {
+        "company": "Enterprise SaaS company (NDA)",
+        "role": "Full Stack Developer, AI Platform",
+        "period": "Jul 2026 – Present",
+        "location": "Ahmedabad, Gujarat",
+        "current": true,
+        "description": "Full-stack engineer on a multi-tenant CRM & operations suite: several Next.js apps on a shared Payload CMS backend. I own AI-workspace, MCP and productivity features end to end, from UI and APIs to access control and rollout.",
+        "achievements": [
+          "Built the MCP access layer: per-user API keys with grant-based RBAC, tenant guards on every tool call, and admin key management with per-key usage metrics",
+          "Shipped the AI workspace's multi-chat experience: parallel streaming chats with per-chat drafts, model/reasoning pickers, CRM record & ticket context, chat folders and a Tools tab",
+          "Built an automatic meeting-summary pipeline (recordings → chunked transcripts → vLLM summaries filed as CRM notes) behind a per-company toggle",
+          "Added voice to the assistant with silence-aware dictation and a gapless text-to-speech queue",
+          "Built email-triggered personal workflows across the mail service, backend and CRM UI, with agents running drafts-only",
+          "Delivered Personal Notes and reusable AI Summary panels, and fixed an IDOR in tenant filtering",
+          "Sped up marketing-email analytics, quotas and exports with server-side aggregation, pagination and queued jobs"
+        ],
+        "technologies": [
+          "Next.js",
+          "React.js",
+          "TypeScript",
+          "Node.js",
+          "Payload CMS",
+          "MongoDB",
+          "MCP",
+          "vLLM",
+          "BullMQ",
+          "AWS S3"
+        ],
+        "libraries": [
+          "Redux Toolkit",
+          "Tailwind CSS",
+          "Zod",
+          "Express.js",
+          "Gmail API",
+          "Microsoft Graph",
+          "Server-Sent Events",
+          "Web Audio API"
+        ]
+      },
       {
         "company": "Aegis (Independent Project)",
         "role": "Freelance Full Stack Developer",
-        "period": "Mar 2026 - Present",
+        "period": "Mar 2026 – Present",
         "location": "Remote",
-        "description": "Leading end-to-end development of Aegis, a multi-tenant AI customer support SaaS platform. Taking full ownership of frontend, backend, AI pipelines, infrastructure, and product roadmap.",
+        "current": true,
+        "description": "Building Aegis, a multi-tenant AI customer support SaaS, end to end: frontend, backend, AI pipelines, infrastructure and product roadmap.",
         "achievements": [
-          "Architected Aegis from scratch — a production AI SaaS platform spanning 3 microservices with LangGraph agent pipelines, PageIndex RAG, and Stripe billing",
-          "Engineered AI DB Tool Access with natural-language query support, allowing LLMs to select tools and construct parameterised queries across PostgreSQL, MySQL, and MongoDB",
-          "Built multi-LLM orchestration supporting OpenAI, Anthropic, Google Gemini, and Ollama with dynamic model routing and per-tenant knowledge bases",
-          "Shipped an embeddable JS chat widget with per-tenant branding and real-time BullMQ job queues for async AI workloads",
-          "Iterated on sprint-based delivery with LangGraph pipeline optimisations, retrieval tuning, and Stripe billing integration for subscription lifecycle management"
+          "Architected Aegis from scratch: a production AI SaaS spanning multiple services, with LangGraph agent pipelines, Page Index RAG and Stripe billing",
+          "Built AI database tool access with natural-language query support: LLMs select tools and build parameterised queries across PostgreSQL, MySQL and MongoDB",
+          "Built multi-LLM orchestration across OpenAI, Anthropic, Google Gemini and Ollama with dynamic routing and per-tenant knowledge bases",
+          "Shipped an embeddable JS chat widget with per-tenant branding and BullMQ job queues for async AI workloads"
         ],
         "technologies": [
           "Next.js",
@@ -562,36 +834,28 @@
         ],
         "libraries": [
           "Zustand",
-          "Radix UI",
-          "Tailwind CSS",
-          "Axios",
-          "React Hooks",
-          "Redux",
           "TanStack Query",
+          "Tailwind CSS",
           "BullMQ",
           "ARQ",
           "SAML SSO",
           "Google OAuth",
-          "AWS Bucket",
-          "Vite",
-          "NumPy",
-          "Pandas",
-          "Cross-Browser Compatibility"
-        ],
-        "gradient": "from-blue-500 to-cyan-500"
+          "Vite"
+        ]
       },
       {
         "company": "iTechOps",
         "role": "Senior Full Stack Developer",
-        "period": "Oct 2024 - Feb 2026",
+        "period": "Oct 2024 – Feb 2026",
         "location": "Ahmedabad, Gujarat",
-        "description": "Led backend and frontend development for enterprise-scale web applications, focusing on microservices architecture, cloud deployment, and system performance.",
+        "current": false,
+        "description": "Led backend and frontend development for enterprise web applications, focusing on microservices, cloud deployment and system performance.",
         "achievements": [
-          "Built and maintained 5+ production web applications using React.js, Next.js 14, TypeScript, Node.js, FastAPI, and .NET APIs across multiple client projects",
-          "Deployed 3-microservice architecture on AWS ECS Fargate with GitHub Actions CI/CD and Docker images pushed to AWS ECR, achieving zero-downtime deployments",
-          "Implemented Redis-cached tool query results and BullMQ async worker pipelines, targeting <3s response time for concurrent workloads",
-          "Developed a real-time Status Page monitoring platform with SignalR, Slack slash commands, multi-channel notifications, and RBAC",
-          "Enforced TypeScript strict mode and Jest unit tests across sprint cycles, reducing bug carryover by ~30% and improving test coverage to ~75% on core modules"
+          "Built and maintained 5+ production web applications with React, Next.js 14, TypeScript, Node.js, FastAPI and .NET APIs across client projects",
+          "Deployed a 3-microservice architecture on AWS ECS Fargate with GitHub Actions CI/CD and Docker images in AWS ECR, with zero-downtime deployments",
+          "Implemented Redis-cached tool query results and BullMQ worker pipelines, targeting <3s responses for concurrent workloads",
+          "Built a real-time Status Page platform with SignalR, Slack slash commands, multi-channel notifications and RBAC",
+          "Enforced TypeScript strict mode and Jest tests, cutting bug carry-over by ~30% and raising core-module coverage to ~75%"
         ],
         "technologies": [
           "Next.js",
@@ -609,206 +873,63 @@
           "Redis",
           "Docker",
           "AWS ECS",
-          "Socket.io"
-        ],
-        "libraries": [
-          "Material-UI",
+          "Socket.io",
           "SignalR",
-          "Redux",
-          "Jest",
-          "React Hooks",
-          "TanStack Query",
-          "BullMQ",
-          "ARQ",
-          "SAML SSO",
-          "Google OAuth",
-          "AWS Bucket",
-          "Vite",
-          "NumPy",
-          "Pandas",
-          "Cross-Browser Compatibility"
+          "Angular"
         ],
-        "gradient": "from-purple-500 to-pink-500"
-      },
-      {
-        "company": "Sarola Infotech",
-        "role": "React Developer",
-        "period": "Jun 2023 - Jul 2024",
-        "location": "Barvala, Gujarat",
-        "description": "Developed and maintained highly responsive web applications using the React ecosystem, with a strong focus on component reusability and performance optimization.",
-        "achievements": [
-          "Developed and shipped 3 production web applications (e-commerce, CRM, admin portals) using React.js, Next.js, TypeScript, and Tailwind CSS",
-          "Integrated 10+ RESTful APIs and optimised frontend data-fetch pipelines with Axios and custom React hooks, reducing average load latency by ~20%",
-          "Built reusable component libraries with Material-UI and Zustand state management, improving component reuse rate by ~40% across projects",
-          "Led 50+ code reviews, resolved performance bottlenecks, and reduced reported application bugs by ~35% over 12 months"
-        ],
-        "technologies": [
-          "React.js",
-          "Next.js",
-          "Node.js",
-          "Express.js",
-          "TypeScript",
-          "Tailwind CSS"
-        ],
-        "libraries": [
-          "Material-UI",
-          "Zustand",
-          "Redux",
-          "Redux Thunk",
-          "React Hooks",
-          "Axios",
-          "Framer Motion",
-          "React Hook Form",
-          "Zod"
-        ],
-        "gradient": "from-indigo-500 to-purple-500"
-      },
-      {
-        "company": "Sarola Infotech",
-        "role": "React Intern",
-        "period": "Dec 2022 - May 2023",
-        "location": "Barvala, Gujarat",
-        "description": "Assisted in developing front-end features using React.js and Tailwind CSS while establishing strong Git workflows and engineering fundamentals.",
-        "achievements": [
-          "Built 5+ frontend features using React.js, Hooks, and Tailwind CSS — contributing to 2 live production deployments",
-          "Participated in daily standups, sprint planning, and peer code reviews",
-          "Established strong Git workflow and engineering fundamentals under the mentorship of senior developers",
-          "Gained hands-on experience with React state management and component architecture"
-        ],
-        "technologies": [
-          "React.js",
-          "Tailwind CSS",
-          "JavaScript",
-          "HTML/CSS",
-          "Git/GitHub"
-        ],
-        "libraries": [
-          "Material-UI",
-          "React Hooks",
-          "Redux",
-          "Bootstrap",
-          "Axios"
-        ],
-        "gradient": "from-teal-500 to-emerald-500"
+        "libraries": ["Redux", "Jest", "TanStack Query", "BullMQ", "ARQ", "SAML SSO", "GitHub Actions"]
       }
     ],
     "education": [
       {
         "institution": "Maharaja Krishnakumarsinhji Bhavnagar University",
-        "degree": "Master of Science in Information Technology (MSc IT)",
-        "period": "Jun 2021 - May 2023",
+        "degree": "M.Sc. Information Technology",
+        "period": "2021 – 2023",
         "location": "Botad, Gujarat"
       },
       {
         "institution": "Maharaja Krishnakumarsinhji Bhavnagar University",
-        "degree": "Bachelor of Computer Application (BCA)",
-        "period": "Jun 2018 - May 2021",
+        "degree": "Bachelor of Computer Applications (BCA)",
+        "period": "2018 – 2021",
         "location": "Botad, Gujarat"
       }
     ],
-    "resumeCta": "Download Full Resume",
-    "resumeLink": "/NitinKanzariya_Resume.pdf",
     "certifications": [
       {
-        "title": "DP-700: Microsoft Azure Data Engineering",
+        "title": "Microsoft Certified: Fabric Data Engineer Associate (DP-700)",
         "issuer": "Microsoft",
-        "link": "https://drive.google.com/file/d/18zRvYLG7QprSkJwuteQQLak069Qnfk6O/view?usp=sharing",
-        "gradient": "from-blue-500 to-cyan-500"
+        "link": "https://drive.google.com/file/d/18zRvYLG7QprSkJwuteQQLak069Qnfk6O/view?usp=sharing"
       }
     ]
   },
   "contact": {
-    "sectionTitle": "Get In Touch",
-    "headline": "Let's Build Something Great",
-    "description": "Have a project in mind? Let's discuss how we can work together to bring your ideas to life.",
-    "infoTitle": "Contact Information",
-    "infoItems": [
-      {
-        "label": "Email",
-        "value": "nkanzariya40@gmail.com",
-        "link": "mailto:nkanzariya40@gmail.com",
-        "icon": "Mail"
-      },
-      {
-        "label": "Phone",
-        "value": "+91 7778877805",
-        "link": "tel:+917778877805",
-        "icon": "Phone"
-      },
-      {
-        "label": "Location",
-        "value": "Ahmedabad, Gujarat, India",
-        "link": "https://maps.google.com/?q=Ahmedabad,Gujarat",
-        "icon": "MapPin"
-      }
-    ],
-    "socialTitle": "Follow me on",
+    "sectionTitle": "contact",
+    "headline": "Let's build something",
+    "description": "Hiring for a full-stack or AI-platform role, or have a product that needs building? Send a note and I'll reply within 24–48 hours.",
     "socialLinks": [
-      {
-        "platform": "GitHub",
-        "url": "https://github.com/nitinkanzariya",
-        "icon": "github"
-      },
-      {
-        "platform": "LinkedIn",
-        "url": "https://linkedin.com/in/nitinkanzariya",
-        "icon": "linkedin"
-      }
+      { "platform": "GitHub", "url": "https://github.com/nitinkanzariya", "icon": "github" },
+      { "platform": "LinkedIn", "url": "https://linkedin.com/in/nitinkanzariya", "icon": "linkedin" }
     ],
     "form": {
-      "nameLabel": "Your Name",
-      "namePlaceholder": "John Doe",
-      "emailLabel": "Email Address",
-      "emailPlaceholder": "john@example.com",
+      "nameLabel": "Name",
+      "namePlaceholder": "Jane Doe",
+      "emailLabel": "Email",
+      "emailPlaceholder": "jane@company.com",
       "subjectLabel": "Subject",
-      "subjectPlaceholder": "Project Inquiry",
+      "subjectPlaceholder": "Full-stack role / project inquiry",
       "messageLabel": "Message",
-      "messagePlaceholder": "Tell me about your project...",
-      "buttonText": "Send Message"
-    },
-    "availability": {
-      "status": "Available for Work",
-      "text": "Currently accepting new projects and freelance opportunities. Let's create something amazing together!"
+      "messagePlaceholder": "What are you building, and where could I help?",
+      "buttonText": "Send message"
     }
-  },
-  "footer": {
-    "logoName": "Nitin Kanzariya",
-    "description": "Full Stack Developer & AI Platform Engineer building production SaaS platforms with React, Next.js, Node.js, Python FastAPI, and LangGraph-powered RAG pipelines.",
-    "quickLinksTitle": "Quick Links",
-    "quickLinks": [
-      { "text": "About", "link": "#about" },
-      { "text": "Skills", "link": "#skills" },
-      { "text": "Projects", "link": "projects" },
-      { "text": "What I Bring", "link": "#what-i-bring" },
-      { "text": "Experience", "link": "experience" },
-      { "text": "Contact", "link": "#contact" }
-    ],
-    "contactInfoTitle": "Get In Touch",
-    "contactInfo": {
-      "location": "Ahmedabad, Gujarat, India",
-      "email": "nkanzariya40@gmail.com",
-      "phone": "+91 7778877805"
-    },
-    "copyright": "Nitin Kanzariya.",
-    "madeWith": {
-      "text": "Made with",
-      "and": "and"
-    },
-    "techStack": "Built with Next.js, Tailwind CSS & Modern Tech"
   },
   "navbar": {
-    "logoName": "Nitin Kanzariya",
     "links": [
-      { "text": "About", "link": "#about" },
-      { "text": "Skills", "link": "#skills" },
-      { "text": "Projects", "link": "#projects" },
-      { "text": "What I Bring", "link": "#what-i-bring" },
-      { "text": "Experience", "link": "#experience" },
-      { "text": "Contact", "link": "#contact" }
-    ],
-    "cta": {
-      "text": "Let's Talk",
-      "link": "#contact"
-    }
+      { "text": "Now", "link": "/#now" },
+      { "text": "Work", "link": "/#work" },
+      { "text": "Process", "link": "/#how-i-work" },
+      { "text": "Toolbox", "link": "/#toolbox" },
+      { "text": "Experience", "link": "/#experience" },
+      { "text": "Contact", "link": "/#contact" }
+    ]
   }
 }
