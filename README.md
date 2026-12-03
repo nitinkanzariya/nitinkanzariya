@@ -1,54 +1,37 @@
-# Nitin Kanzariya - Portfolio
+# Nitin Kanzariya: Portfolio
 
-A personal portfolio website built with Next.js, React, and Tailwind CSS. It features a modern, responsive design with smooth animations and interactive components.
-
-## Tech Stack
-
-- **Framework**: [Next.js](https://nextjs.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **UI Components**: [Radix UI](https://www.radix-ui.com/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Animations**: Motion
-- **Language**: TypeScript
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18 or higher recommended)
-- npm
-
-### Installation
-
-1. Install dependencies:
-```bash
-npm install
-```
-
-2. Configure environment variables (optional, for contact form email functionality):
-Copy the example environment file and fill in your SMTP credentials:
-```bash
-cp .env.local.example .env.local
-```
-
-3. Run the development server:
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-### Build for Production
-
-To create an optimized production build:
-```bash
-npm run build
-npm start
-```
+An "engineer's notebook" portfolio built with Next.js 16, React 19, TypeScript and Tailwind CSS v4.
 
 ## Features
 
-- Responsive and modern design
-- Dark/Light mode support
-- Interactive UI components
-- Contact form with email integration
+- **Now / case studies / How I work**: what I'm shipping, detailed case studies, and my process with real evidence.
+- **Interactive architecture diagrams**: data-driven SVG (`src/data/diagrams.ts`), keyboard accessible, with a list view.
+- **⌘K command palette**: jump to sections, projects and technologies, or hand a question to the assistant.
+- **"Ask about me" assistant**: `/api/ask` streams answers from Google Gemini (free tier), grounded in a knowledge prompt built from the site content. Rate-limited per IP.
+- **Filterable projects**: search plus category and tech filters on `/projects`, synced to the URL.
+- **Static by default**: every project, case study and tech page is generated from `src/data/content.json`.
+- Ink (dark) / Paper (light) themes, reduced-motion support, JSON-LD, sitemap, OG image.
+
+## Editing content
+
+Everything lives in `src/data/content.json`, typed by `src/lib/content.ts`. Architecture diagrams live in `src/data/diagrams.ts`.
+Work done under NDA must stay anonymised; `npm run check:anon` fails the build if confidential names appear (it also runs in CI).
+
+## Getting started
+
+```bash
+npm install
+cp .env.local.example .env.local   # optional: SMTP for the contact form, GEMINI_API_KEY for the assistant
+npm run dev
+```
+
+Without `GEMINI_API_KEY` the assistant shows an offline state; everything else works.
+
+## Scripts
+
+| script | does |
+| --- | --- |
+| `npm run dev` | dev server |
+| `npm run build` / `npm start` | production build / serve |
+| `npm run typecheck` | `tsc --noEmit` |
+| `npm run check:anon` | scan `src/`, `public/` and the README for confidential names |

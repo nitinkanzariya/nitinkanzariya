@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
+import { site } from "@/lib/content";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://nitinkanzariya.vercel.app";
-
   return {
     rules: [
       {
@@ -11,6 +10,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${site.url}/sitemap.xml`,
   };
 }

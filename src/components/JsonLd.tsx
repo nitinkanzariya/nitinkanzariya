@@ -1,110 +1,86 @@
-import content from "@/data/content.json";
+import { content, site } from "@/lib/content";
 
-const BASE_URL = "https://nitinkanzariya.vercel.app";
+function Script({ data }: { data: unknown }) {
+  return (
+    <script
+      type="application/ld+json"
+      // JSON.stringify output is safe here; escape "<" to prevent </script> breakouts.
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
+    />
+  );
+}
 
-function PersonSchema() {
-  const schema = {
+export function JsonLd() {
+  const person = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Nitin Kanzariya",
-    url: BASE_URL,
-    image: `${BASE_URL}/profile_photo.JPG`,
-    jobTitle: "Full Stack Developer & AI Platform Engineer",
-    description: content.hero.description,
-    email: "nkanzariya40@gmail.com",
-    telephone: "+917778877805",
+    name: site.name,
+    url: site.url,
+    image: `${site.url}/profile_photo.JPG`,
+    jobTitle: site.role,
+    description: content.hero.intro,
+    email: `mailto:${site.email}`,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Ahmedabad",
       addressRegion: "Gujarat",
       addressCountry: "IN",
     },
-    sameAs: [
-      "https://github.com/nitinkanzariya",
-      "https://linkedin.com/in/nitinkanzariya",
-    ],
+    sameAs: [site.github, site.linkedin],
     knowsAbout: [
-      "React.js",
+      "Full Stack Development",
+      "AI Platform Engineering",
+      "Model Context Protocol (MCP)",
+      "Payload CMS",
+      "Multi-tenant SaaS",
+      "Retrieval-Augmented Generation",
+      "LangGraph",
+      "vLLM",
+      "React",
       "Next.js",
       "Node.js",
       "TypeScript",
       "Python",
       "FastAPI",
-      "LangGraph",
-      "LangChain",
-      "RAG Pipelines",
-      "AI Platform Engineering",
-      "Full Stack Development",
       "MongoDB",
       "PostgreSQL",
       "Docker",
     ],
-    alumniOf: {
+    alumniOf: content.experience.education.map((e) => ({
       "@type": "CollegeOrUniversity",
-      name: "Maharaja Krishnakumarsinhji Bhavnagar University",
-    },
+      name: e.institution,
+    })),
   };
 
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
-}
-
-function WebSiteSchema() {
-  const schema = {
+  const website = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Nitin Kanzariya — Portfolio",
-    url: BASE_URL,
-    description:
-      "Nitin Kanzariya — Full Stack Developer & AI Platform Engineer. Building production SaaS platforms with React, Next.js, Node.js, Python FastAPI, and LangGraph-powered RAG pipelines.",
-    author: {
-      "@type": "Person",
-      name: "Nitin Kanzariya",
-    },
+    name: site.name,
+    url: site.url,
+    author: { "@type": "Person", name: site.name },
   };
 
   return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
-}
-
-export function JsonLd() {
-  return (
     <>
-      <PersonSchema />
-      <WebSiteSchema />
+      <Script data={person} />
+      <Script data={website} />
     </>
   );
 }
 
-// Breadcrumb component for sub-pages
-export function BreadcrumbJsonLd({
-  items,
-}: {
-  items: { name: string; url: string }[];
-}) {
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: items.map((item, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: item.name,
-      item: item.url,
-    })),
-  };
-
+export function BreadcrumbJsonLd({ items }: { items: { name: string; url: string }[] }) {
   return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+    <Script
+      data={{
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: items.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.name,
+          item: item.url,
+        })),
+      }}
     />
   );
 }
